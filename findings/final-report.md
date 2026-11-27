@@ -63,11 +63,54 @@ The following activities were performed:
 
 The application contains a SQL injection vulnerability in its product category filtering functionality.
 
-Improper handling of user input allows the intended SQL query filtering logic to be altered.
+Improper handling of user input allows the intended SQL query filtering logic to be altered. This allows users to bypass the normal category restrictions and retrieve products from multiple categories.
 
-The vulnerability was successfully demonstrated in the PortSwigger training environment.
+## 7. SQL Injection Validation and Results
 
-## 7. Security Impact
+**Vulnerable URL:**
+
+`https://0a45005904e6a17e80783fcf0090000b.web-security-academy.net/filter`
+
+**HTTP Method:** GET
+
+**Vulnerable Parameter:** `category`
+
+**Payload Used:**
+
+`'+OR+1=1--`
+
+**Observed Result:**
+
+After submitting the modified request, the application displayed products from multiple categories instead of restricting the results to the selected category.
+
+The following 20 product records were visible:
+
+1. Gym Suit
+2. The Giant Enter Key
+3. Couple's Umbrella
+4. Poo Head - It's not just an insult anymore.
+5. Eggtastic, Fun, Food Eggcessories
+6. Inflatable Holiday Home
+7. Snow Delivered To Your Door
+8. Folding Gadgets
+9. Com-Tool
+10. There is No 'I' in Team
+11. WTF? - The adult party game
+12. Roulette Drinking Game
+13. Paintball Gun - Thunder Striker
+14. Single Use Food Hider
+15. Hydrated Crackers
+16. Sprout More Brain Power
+17. Packaway Carport
+18. Eco Boat
+19. High-End Gift Wrapping
+20. Conversation Controlling Lemon
+
+**Result:** The PortSwigger Academy lab displayed the successful completion confirmation.
+
+**Evidence:** Screenshots of the modified request, returned response, displayed products, and successful lab completion are saved in the `screenshots` folder.
+
+## 8. Security Impact
 
 SQL injection may allow attackers to:
 
@@ -78,7 +121,7 @@ SQL injection may allow attackers to:
 
 This demonstrates the importance of secure database query handling.
 
-## 8. Recommendations
+## 9. Recommendations
 
 The following security measures are recommended:
 
@@ -90,7 +133,7 @@ The following security measures are recommended:
 6. Perform regular security testing.
 7. Keep application frameworks and database software updated.
 
-## 9. Evidence
+## 10. Evidence
 
 Screenshots are available in the repository's `screenshots` folder.
 
@@ -104,7 +147,7 @@ Evidence includes:
 - SQL injection testing evidence.
 - Successful lab completion confirmation.
 
-## 10. Project Deliverables
+## 11. Project Deliverables
 
 The repository contains:
 
@@ -114,7 +157,7 @@ The repository contains:
 - `screenshots/` – Assessment evidence.
 - `final_report.md` – Final security assessment report.
 
-## 11. Conclusion
+## 12. Conclusion
 
 The SQL injection lab was successfully completed in the authorized PortSwigger Web Security Academy environment.
 
