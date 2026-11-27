@@ -91,7 +91,7 @@ They include:
 
 - `findings/` – Testing observations and vulnerability findings.
 - `screenshots/` – Evidence captured during testing.
-- `final_report.md` – Final security assessment report.
+- `findings/final-report.md` – Final security assessment report.
 - `README.md` – Project overview, testing steps, findings, and recommendations.
 
 ## 11. Disclaimer
