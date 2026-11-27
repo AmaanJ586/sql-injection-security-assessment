@@ -13,6 +13,7 @@
 - [ ] Never directly concatenate user input into SQL queries.
 - [ ] Keep SQL commands separate from user-supplied data.
 - [ ] Use safe database query methods provided by the application framework.
+- [ ] Avoid constructing dynamic SQL queries using untrusted user input.
 
 ## 3. Database Security
 
